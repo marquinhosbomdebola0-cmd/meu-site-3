@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verificando Segurança...</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div id="loading">
+
+        <h1>⚠️ ALERTA DE SEGURANÇA</h1>
+
+        <p class="msg">
+            Detectamos uma possível exposição de informações do seu dispositivo...
+        </p>
+
+        <div class="progress">
+            <div class="bar" id="bar"></div>
+        </div>
+
+        <p id="status">Analisando dispositivo...</p>
+
+    </div>
+
+    <div id="resultado" class="hidden">
+
+        <h1>😅 Calma!</h1>
+
+        <p>
+            Isso foi apenas uma simulação.
+        </p>
+
+        <p>
+            Nenhum dado do seu celular foi coletado.
+        </p>
+
+        <h2>🎯 Objetivo do Projeto</h2>
+
+        <p>
+            Este projeto faz parte de um trabalho do curso de
+            <strong>Redes de Computadores</strong> e tem como objetivo
+            conscientizar sobre os riscos de escanear QR Codes desconhecidos.
+        </p>
+
+        <p>
+            Antes de abrir qualquer QR Code:
+        </p>
+
+        <ul>
+            <li>✔ Verifique quem enviou.</li>
+            <li>✔ Confira o endereço do site.</li>
+            <li>✔ Evite QR Codes encontrados em locais suspeitos.</li>
+            <li>✔ Nunca informe senhas sem verificar o site.</li>
+        </ul>
+
+        <button onclick="location.reload()">Repetir</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
